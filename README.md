@@ -1,10 +1,11 @@
-- 👋 Hi, I’m @AAKASH22269796
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+<p align="center">
+  <img src="./assets/header.svg" alt="Aakash Mahatha — Systems, Networking, and Applied AI" width="100%" />
+</p>
 
-<!---
-AAKASH22269796/AAKASH22269796 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <img src="./assets/stack.svg" alt="Core Stack" width="100%" />
+</p>
+
+<p align="center">
+  <sub><code>SYS // READY</code> · Building fast systems, network tools &amp; minimal software.</sub>
+</p>

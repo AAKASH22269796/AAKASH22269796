@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="100%" role="img" aria-label="Aakash Mahatha — Systems, Networking, and Applied AI">
+  <defs>
+    <!-- Surface & Glow Gradients -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a0f" />
+      <stop offset="55%" stop-color="#0b1018" />
+      <stop offset="100%" stop-color="#070b12" />
+    </linearGradient>
+
+    <radialGradient id="ambient-cyan" cx="78%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.12" />
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#070a0f" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambient-teal" cx="15%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#070a0f" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="20%" stop-color="#00e5ff" stop-opacity="0.7" />
+      <stop offset="80%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="scan-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00e5ff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Subtle Dot Matrix Pattern -->
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.65" />
+    </pattern>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="838" height="218" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+    @keyframes pulseRing {
+      0% { opacity: 0.65; transform: scale(1); }
+      100% { opacity: 0; transform: scale(2.6); }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateY(-20px); opacity: 0; }
+      12% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { transform: translateY(230px); opacity: 0; }
+    }
+    @keyframes eqBar1 {
+      0%, 100% { transform: scaleY(0.4); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes eqBar2 {
+      0%, 100% { transform: scaleY(0.85); }
+      50% { transform: scaleY(0.35); }
+    }
+    @keyframes eqBar3 {
+      0%, 100% { transform: scaleY(0.55); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes eqBar4 {
+      0%, 100% { transform: scaleY(0.95); }
+      50% { transform: scaleY(0.45); }
+    }
+    .dot-core {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2.8s ease-in-out infinite;
+    }
+    .dot-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 2.8s ease-out infinite;
+    }
+    .scanner {
+      animation: scanSweep 7.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    .eq-bar {
+      transform-box: fill-box;
+      transform-origin: bottom;
+    }
+    .bar1 { animation: eqBar1 1.9s ease-in-out infinite; }
+    .bar2 { animation: eqBar2 2.3s ease-in-out infinite; }
+    .bar3 { animation: eqBar3 1.7s ease-in-out infinite; }
+    .bar4 { animation: eqBar4 2.1s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Card Surface -->
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="838" height="218" rx="14" ry="14" fill="url(#bg-grad)" />
+    <rect x="1" y="1" width="838" height="218" fill="url(#dot-grid)" />
+    <rect x="1" y="1" width="838" height="218" fill="url(#ambient-cyan)" />
+    <rect x="1" y="1" width="838" height="218" fill="url(#ambient-teal)" />
+
+    <!-- Subtle Geometric Orbit Accent (Right Side) -->
+    <g opacity="0.22" transform="translate(715, 108)">
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 5" />
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#00e5ff" stroke-width="0.75" stroke-opacity="0.45" stroke-dasharray="18 10 4 10" />
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#334155" stroke-width="0.75" />
+      <line x1="-82" y1="0" x2="-52" y2="0" stroke="#1e293b" stroke-width="1" />
+      <line x1="52" y1="0" x2="82" y2="0" stroke="#1e293b" stroke-width="1" />
+      <line x1="0" y1="-82" x2="0" y2="-52" stroke="#1e293b" stroke-width="1" />
+      <line x1="0" y1="52" x2="0" y2="82" stroke="#1e293b" stroke-width="1" />
+      <circle cx="0" cy="0" r="2.2" fill="#00e5ff" opacity="0.8" />
+    </g>
+
+    <!-- Animated Scanline -->
+    <rect class="scanner" x="0" y="0" width="840" height="1.2" fill="url(#scan-beam)" />
+  </g>
+
+  <!-- Crisp Outer Hairline Border -->
+  <rect x="1" y="1" width="838" height="218" rx="14" ry="14" fill="none" stroke="#1b2434" stroke-width="1.2" />
+
+  <!-- Precision HUD Corner Brackets -->
+  <g fill="none" stroke="#00e5ff" stroke-width="1.5" stroke-linecap="round" opacity="0.75">
+    <path d="M 16 26 L 16 16 L 26 16" />
+    <path d="M 814 16 L 824 16 L 824 26" />
+    <path d="M 16 194 L 16 204 L 26 204" />
+    <path d="M 814 204 L 824 204 L 824 194" />
+  </g>
+
+  <!-- Top Telemetry Row -->
+  <g>
+    <circle class="dot-ring" cx="44" cy="39" r="3.5" fill="none" stroke="#00f5d4" stroke-width="1" />
+    <circle class="dot-core" cx="44" cy="39" r="3.2" fill="#00f5d4" />
+    <text x="58" y="42.5" class="mono" font-size="12" fill="#94a3b8" letter-spacing="1.6">SYS // ONLINE</text>
+    <text x="796" y="42.5" class="mono" font-size="12" fill="#475569" text-anchor="end" letter-spacing="1.4">ID · AAKASH22269796</text>
+  </g>
+
+  <!-- Center Identity -->
+  <g>
+    <text x="42" y="106" class="sans" font-size="36" font-weight="700" fill="#f8fafc" letter-spacing="2.2">AAKASH MAHATHA</text>
+    <text x="44" y="135" class="mono" font-size="13.5" fill="#94a3b8" letter-spacing="0.8">
+      <tspan fill="#00e5ff">&gt;_</tspan>
+      <tspan dx="6">Systems Engineering  ·  Network Tooling  ·  Applied AI</tspan>
+    </text>
+  </g>
+
+  <!-- Subtle Divider Hairline -->
+  <rect x="42" y="156" width="560" height="1" fill="url(#accent-line)" />
+
+  <!-- Bottom Minimal Spec Strip -->
+  <g class="mono" font-size="12" letter-spacing="1.1">
+    <text x="42" y="180" fill="#475569">01</text>
+    <text x="64" y="180" fill="#cbd5e1">LOW-LATENCY C++</text>
+
+    <text x="214" y="180" fill="#334155">|</text>
+
+    <text x="234" y="180" fill="#475569">02</text>
+    <text x="256" y="180" fill="#cbd5e1">NET AUTOMATION</text>
+
+    <text x="398" y="180" fill="#334155">|</text>
+
+    <text x="418" y="180" fill="#475569">03</text>
+    <text x="440" y="180" fill="#cbd5e1">FULL-STACK &amp; CV</text>
+  </g>
+
+  <!-- Minimal Signal Visualizer (Bottom Right) -->
+  <g fill="#00e5ff" opacity="0.65">
+    <rect class="eq-bar bar1" x="774" y="166" width="2.5" height="14" rx="1" />
+    <rect class="eq-bar bar2" x="780" y="166" width="2.5" height="14" rx="1" />
+    <rect class="eq-bar bar3" x="786" y="166" width="2.5" height="14" rx="1" />
+    <rect class="eq-bar bar4" x="792" y="166" width="2.5" height="14" rx="1" />
+  </g>
+</svg>

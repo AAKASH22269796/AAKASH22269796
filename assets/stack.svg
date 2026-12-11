@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 84" width="100%" role="img" aria-label="Core Stack: Systems, Automation, AI, Web">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1018" />
+      <stop offset="100%" stop-color="#070a0f" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif;
+    }
+  </style>
+
+  <!-- Card 1: Systems -->
+  <g>
+    <rect x="1" y="1" width="198" height="82" rx="10" fill="url(#card-bg)" stroke="#1b2434" stroke-width="1.1" />
+    <rect x="16" y="15" width="18" height="2" rx="1" fill="#00e5ff" opacity="0.85" />
+    <text x="16" y="34" class="mono" font-size="12" fill="#64748b" letter-spacing="1.2">01 // SYSTEMS</text>
+    <text x="16" y="56" class="sans" font-size="14" font-weight="600" fill="#e2e8f0">C++ · Rust</text>
+    <text x="16" y="72" class="mono" font-size="12" fill="#475569">engines &amp; perf</text>
+  </g>
+
+  <!-- Card 2: Network -->
+  <g transform="translate(214, 0)">
+    <rect x="0" y="1" width="198" height="82" rx="10" fill="url(#card-bg)" stroke="#1b2434" stroke-width="1.1" />
+    <rect x="16" y="15" width="18" height="2" rx="1" fill="#38bdf8" opacity="0.85" />
+    <text x="16" y="34" class="mono" font-size="12" fill="#64748b" letter-spacing="1.2">02 // NETWORK</text>
+    <text x="16" y="56" class="sans" font-size="14" font-weight="600" fill="#e2e8f0">Linux · Shell</text>
+    <text x="16" y="72" class="mono" font-size="12" fill="#475569">traffic &amp; ops</text>
+  </g>
+
+  <!-- Card 3: Intelligence -->
+  <g transform="translate(428, 0)">
+    <rect x="0" y="1" width="198" height="82" rx="10" fill="url(#card-bg)" stroke="#1b2434" stroke-width="1.1" />
+    <rect x="16" y="15" width="18" height="2" rx="1" fill="#14b8a6" opacity="0.85" />
+    <text x="16" y="34" class="mono" font-size="12" fill="#64748b" letter-spacing="1.2">03 // APPLIED AI</text>
+    <text x="16" y="56" class="sans" font-size="14" font-weight="600" fill="#e2e8f0">Python · CV</text>
+    <text x="16" y="72" class="mono" font-size="12" fill="#475569">vision &amp; tools</text>
+  </g>
+
+  <!-- Card 4: Web -->
+  <g transform="translate(642, 0)">
+    <rect x="0" y="1" width="197" height="82" rx="10" fill="url(#card-bg)" stroke="#1b2434" stroke-width="1.1" />
+    <rect x="16" y="15" width="18" height="2" rx="1" fill="#818cf8" opacity="0.85" />
+    <text x="16" y="34" class="mono" font-size="12" fill="#64748b" letter-spacing="1.2">04 // INTERFACE</text>
+    <text x="16" y="56" class="sans" font-size="14" font-weight="600" fill="#e2e8f0">JS · Web</text>
+    <text x="16" y="72" class="mono" font-size="12" fill="#475569">web products</text>
+  </g>
+</svg>
